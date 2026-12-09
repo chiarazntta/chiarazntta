@@ -263,7 +263,7 @@ a {
     text-align: center;
     background-image:
         linear-gradient(rgba(20, 12, 14, 0.55), rgba(20, 12, 14, 0.65)),
-        url("../images/festival");
+        url("festival");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -275,7 +275,7 @@ a {
     background-color: #34201e;
     background-image:
         linear-gradient(rgba(20, 12, 14, 0.35), rgba(20, 12, 14, 0.55)),
-        url("../images/festival");
+        url("festival");
     background-position: center center;
     background-size: cover;
     background-repeat: no-repeat;
