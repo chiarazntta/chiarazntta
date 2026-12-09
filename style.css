@@ -79,7 +79,7 @@ a {
 
     background-image:
         linear-gradient(rgba(18, 12, 14, 0.48), rgba(18, 12, 14, 0.72)),
-        url("../images/festival");
+        url("festival");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
